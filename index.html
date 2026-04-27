@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Expense Tracker</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="container">
+      <header class="header">
+        <h1>Expense Tracker</h1>
+      </header>
+
+      <form id="expense-form">
+        <div class="input-group">
+          <input
+            type="text"
+            id="expense-name"
+            placeholder="What was this for?"
+            required
+          />
+          <input
+            type="number"
+            id="expense-amount"
+            placeholder="Amount"
+            step="0.01"
+            min="0"
+            required
+          />
+          <input
+            type="date"
+            id="expense-date"
+            required
+          />
+        </div>
+        <button type="submit" class="btn-primary">Add Expense</button>
+      </form>
+
+      <div class="expenses-section">
+        <div class="expenses-header">
+          <h2>Recent Expenses</h2>
+          <button id="clear-all" class="btn-secondary">Clear All</button>
+        </div>
+        <ul id="expense-list">
+          <!-- Expenses will be dynamically added here -->
+        </ul>
+      </div>
+
+      <div id="total-container">
+        <h3>Total Spent</h3>
+        <p class="total-amount-display">$<span id="total-amount">0.00</span></p>
+      </div>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>
